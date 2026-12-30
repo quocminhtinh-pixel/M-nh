@@ -1,0 +1,6 @@
+{
+  "name": "Thiên Cơ",
+  "description": "Không gian huyền học toàn diện: Tử Vi Đẩu Số, Chiêm Tinh Hoàng Đạo, 78 lá Tarot, 64 Quẻ Kinh Dịch và Thần Số Học với phân tích chuyên sâu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
